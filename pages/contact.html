@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="My Contact Information">
+    <title>My Personal CV</title>
+    <link rel="icon" href="../images/favicon.png" type="image/png">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="hero" id="top">
+        <h1> Contact Information</h1>
+    
+    </header>
+
+    <nav>
+        <a href="../index.html">Home</a>
+        <a href="education.html">Education</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <main>
+        <section class="card">
+            <h2>Send Me A Message</h2>
+            <form action="#" method="post"> 
+                <p>
+                    <label for="name">Full Name:</label><br>
+                    <input type="text" id="name" name="name" required>
+                </p>
+
+                <p>
+                    <label for="email">Email Address:</label><br>
+                    <input type="email" id="email" name="email" required>
+                </p>
+
+                <p>
+                    <label for="reason">Reason for Contact:</label><br>
+                    <select id="reason" name="reason" required>
+                      <option selected disabled>--Choose an option--</option>
+                      <option>Job Opportunity</option>
+                      <option>Scholarship</option>
+                      <option>Just saying hello</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="message">Message:</label><br>
+                    <textarea id="message" name="message" required></textarea>
+                </p>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </section><br>
+
+        <section class="card">
+            <h2>Direct Links</h2>
+            <ul>
+                <li>Email: <a href="mailto:nourahd6000@gmail.com">nourahd6000@gmail.com</a></li>
+                <li>GitHub: <a href="https://github.com/nourahd6000-beep" target="_blank" rel="noopener noreferrer">github.com/nourahd6000-beep</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Noora Ahmed.</p>
+        <a href="#top">Back to top</a>
+    </footer>
+    
+</body>
+</html>
